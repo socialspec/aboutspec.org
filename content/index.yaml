@@ -81,9 +81,7 @@ publishers:
   description: |
     Use the AboutSpec API to make your about page content available in more places:
 
-    - Create a file called `about.md`
-    - Add your profile in [Markdown](https://daringfireball.net/projects/markdown/) format
-    - Include as many links and images as you like!
+    - Create an `about.md` file and write your profile using [Markdown](https://daringfireball.net/projects/markdown/), including links and images
     - Publish it at `/.well-known/about.md`
     - Allow [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) requests
 
